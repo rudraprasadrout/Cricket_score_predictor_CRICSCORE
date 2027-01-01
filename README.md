@@ -3,7 +3,7 @@
 Predicting the pulse of the game using Machine Learning.
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
-[![Framework](https://img.shields.io/badge/Framework-Streamlit-FF4B4B.svg)](https://streamlit.io/)
+[![Framework](https://img.shields.io/badge/Framework-Flask-FF4B4B.svg)](https://streamlit.io/)
 [![ML](https://img.shields.io/badge/ML-Linear%20Regression-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
