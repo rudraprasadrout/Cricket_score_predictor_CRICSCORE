@@ -60,6 +60,19 @@ Launch the **Streamlit** web application locally by executing:
    ```bash
    streamlit run app.py
    ```
+
+### Run the API with Docker
+
+Build the image from the repository root and start the API:
+
+```bash
+docker build -t cricscore-api .
+docker run --rm -p 5000:5000 cricscore-api
+```
+
+The API will be available at `http://localhost:5000`. To use a different port,
+set the `PORT` environment variable in the container and map that port.
+
 ---
 
 ## 📊 How it Works
