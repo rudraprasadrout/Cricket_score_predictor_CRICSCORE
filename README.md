@@ -58,7 +58,7 @@ Install the necessary Python libraries using `pip`:
 Launch the **Streamlit** web application locally by executing:
 
    ```bash
-   streamlit run app.py
+   python -m run app.py
    ```
 
 ### Run the API with Docker
